@@ -1,2 +1,2 @@
 # FilePlayer
-FilePlayer - MFSP (Multi-media File Slide Player)
+FilePlayer - FP/MFSP (Multi-media File Slide Player)
