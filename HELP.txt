@@ -1,0 +1,51 @@
+FILEPLAYER QUICK HELP
+Add files in Setup, choose audience displays in View, then Play. See Info for supported formats, credits, support, licensing and legal documents.
+
+PLAYLIST AND SETTINGS
+Drag rows to reorder; Ctrl/Shift selects multiple rows. Use Play checkboxes to include or exclude entries. Sort by name, type, folder/path or order added; grouping sorts within each group. Add folder includes supported files in subfolders. Save the playlist to retain changes; Save as startup makes it the default.
+Timing and zoom can be set by file type or overridden for each entry. Settings also contains appearance, interface size, interaction, notifications, controls and editable keyboard shortcuts.
+
+DEFAULT KEYS (edit in Settings > Keyboard shortcuts)
+Play: P
+Stop: S
+Pause / resume: Space
+Auto: A
+Manual: M
+Next page / slide / item: Right or PageDown
+Previous page / slide / item: Left or PageUp
+Next file: Ctrl+Right; on interactive content use Ctrl+Shift+F, Ctrl+Shift+Right or Ctrl+Alt+PageDown.
+Previous file: Ctrl+Left; on interactive content use Ctrl+Shift+B, Ctrl+Shift+Left or Ctrl+Alt+PageUp.
+Navigation does not change Auto/Manual mode.
+Toggle fullscreen: F11
+Leave fullscreen: Escape
+Lock / unlock content interaction: Ctrl+Alt+Shift+I
+Show / hide playback bar: Ctrl+Alt+Shift+Menu or Ctrl+Alt+Shift+C
+Playback menu: Ctrl+Alt+Menu or Ctrl+Alt+Shift+M
+Menu means the keyboard context-menu/Apps key. Plain Menu and Shift+F10 retain their normal behavior. Shortcuts apply while FilePlayer or its presentation window has focus.
+
+PLAYBACK BAR
+The bar appears on Play. Move to a bottom corner or bottom-center, or move the pointer quickly, to reveal it. It hides after three seconds without movement by default. Temporary hiding does not disable pointer reveal. Settings changes size, location, opacity, timeout and mirror visibility.
+Images have previous/next file and slideshow Play/Pause. PDF/PowerPoint also have separate page/slide buttons. Media adds rewind/forward, timeline, volume and mute. Minus/plus changes supported visual zoom in 10% steps. The small checkbox locks/unlocks content; the menu button opens playback options.
+
+WEB AND CONTENT INTERACTION
+Locked content is display-only. Unlock for clicking, scrolling and typing in websites or native Office windows. Use the reserved next/previous-file combinations above when ordinary navigation belongs to the content. Websites may require internet access, cookies or sign-in and may behave differently when revisited.
+Web zoom cycle: Ctrl+Alt+Shift+0
+Fit to window: Ctrl+Alt+Shift+1
+Fit width: Ctrl+Alt+Shift+2
+Fit height: Ctrl+Alt+Shift+3
+100%: Ctrl+Alt+Shift+4
+Default and per-entry zoom also offer custom percentages. Native Office windows use their own viewing settings.
+
+DISPLAYS
+View chooses audience screens and independent primary/extended window modes. Extended: Primary + All others is the default. Windowed playback starts at about a quarter of the screen; maximized and borderless fullscreen are available. Closing the primary content window need not stop other displays. Stop ends playback on all outputs. View can hide the presenter preview.
+
+OFFICE AND MEDIA
+DOCX/XLSX are not slide-oriented. Export to PDF for predictable presentation, or configure Word/Excel reading views, toolbars and zoom. Installed desktop Word/Excel/PowerPoint is required for the corresponding native formats. FilePlayer does not convert files.
+Playback depends on Windows codecs and installed components. Test your exact media before presenting; use trusted, lawfully licensed codecs or convert incompatible files. Settings can show a failed-file notice for four seconds before skipping. Rare images may also need Windows support.
+General custom Windows-app opening and LaTeX typesetting are future possibilities; optional LaTeX extensions currently show source text only.
+
+LOOP MEMORY
+Images and PDF pages are cached; visited web pages remain live for reuse. The next two entries and previous entry receive cache priority, then more local content is warmed when RAM allows. Small media (up to 10 MiB) is read into Windows' shared file cache; larger media streams normally. Windows ultimately decides file-cache residency. Under low RAM, inactive content is evicted first. Clear caches stops playback and frees app caches; browser cookies/disk cache remain.
+
+AGREEMENT
+Settings opens the first-run notice and shows saved acceptance. Agree saves acceptance. Withdrawing requires two confirmations and closes FilePlayer; acceptance is required on the next launch. Info opens the legal documents in an in-app reader.

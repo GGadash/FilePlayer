@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<rect x="4" y="4" width="248" height="248" rx="48" fill="#101827"/>
+<rect x="34" y="28" width="188" height="136" rx="18" fill="#29B8A3"/>
+<rect x="45" y="39" width="166" height="114" rx="10" fill="#183347"/>
+<path d="M104 64V130L162 97Z" fill="white"/>
+<rect x="79" y="172" width="98" height="7" rx="3" fill="#F2C66D"/>
+<text x="128" y="225" text-anchor="middle" font-family="Segoe UI, sans-serif" font-weight="600" font-size="45" fill="white">FP</text>
+</svg>

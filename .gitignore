@@ -1,0 +1,11 @@
+.tools/
+**/bin/
+**/obj/
+artifacts/
+.vs/
+*.user
+
+# Local fixtures and archives are not public source.
+Files/Test-Only/
+Files.7z
+**/data/
