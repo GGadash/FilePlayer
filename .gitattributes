@@ -1,0 +1,3 @@
+# Preserve supplied sample and third-party notice bytes across platforms.
+Files/** -text
+licenses/** -text
