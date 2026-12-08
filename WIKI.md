@@ -68,4 +68,4 @@ FilePlayer source is under the [MIT licence](LICENSE). Public acknowledgement is
 
 Review the [Disclaimer](LEGAL_DISCLAIMER.md), [Terms](TERMS_OF_USE.md) and [Privacy Notice](PRIVACY_NOTICE.md). First launch asks for acceptance. Settings reopens the notice; withdrawing requires two confirmations and closes the app.
 
-![Earlier interface screenshot](screenshot/MFSP-Screenshot-S.png)
+![FilePlayer interface](screenshot/MFSP-Screenshot-S.png)

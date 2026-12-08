@@ -32,4 +32,4 @@ Review the [Disclaimer](LEGAL_DISCLAIMER.md), [Terms](TERMS_OF_USE.md) and [Priv
 
 [User guide](WIKI.md) · [Release notes](RELEASE_NOTES.md)
 
-![Earlier interface screenshot](screenshot/MFSP-Screenshot-S.png)
+![FilePlayer interface](screenshot/MFSP-Screenshot-S.png)

@@ -8,7 +8,7 @@ Download the ZIP from [Releases](https://github.com/GGadash/FilePlayer/releases/
 
 The ten-file demo playlist loads by default. `Demo/Demo.mfsp.json` references `Demo/Media/` using relative paths. Replace it in Setup or save your own startup playlist. Test-only fixtures are not bundled.
 
-![FilePlayer interface (earlier screenshot; current UI has refinements)](screenshot/MFSP-Screenshot-S.png)
+![FilePlayer interface](screenshot/MFSP-Screenshot-S.png)
 
 ## Features
 
