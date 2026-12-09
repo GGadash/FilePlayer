@@ -1,4 +1,4 @@
-FilePlayer 0.14.0-rc.1 — Windows x64 portable
+FilePlayer 0.14.0-rc.2 — Windows x64 portable
 FilePlayer - FP/MFSP (Multi-media File Slide Player) by Gadash
 
 1. Extract the entire ZIP into a writable folder.

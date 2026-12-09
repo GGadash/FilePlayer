@@ -2,9 +2,9 @@
 
 FilePlayer is a file player that works like a media player while combining documents, images, video, audio and web pages into a mixed-file slideshow for display or presentation.
 
-## 0.14.0-rc.1 — Windows x64 portable
+## 0.14.0-rc.2 — Windows x64 portable
 
-Download the ZIP from [Releases](https://github.com/GGadash/FilePlayer/releases/tag/v0.14.0-rc.1), extract the whole folder, then run `FilePlayer.exe`. The .NET runtime is included. Microsoft Edge WebView2 Runtime and suitable Windows codecs are still required; Office formats need their corresponding installed desktop applications.
+Download the ZIP from [Releases](https://github.com/GGadash/FilePlayer/releases/tag/v0.14.0-rc.2), extract the whole folder, then run `FilePlayer.exe`. The .NET runtime is included. Microsoft Edge WebView2 Runtime and suitable Windows codecs are still required; Office formats need their corresponding installed desktop applications.
 
 The ten-file demo playlist loads by default. `Demo/Demo.mfsp.json` references `Demo/Media/` using relative paths. Replace it in Setup or save your own startup playlist. Test-only fixtures are not bundled.
 

@@ -1,6 +1,6 @@
 # FilePlayer roadmap
 
-Current RC: 0.14.0-rc.1. See RELEASE_NOTES.md for delivered changes.
+Current RC: 0.14.0-rc.2. See RELEASE_NOTES.md for delivered changes.
 
 - Validate clean Windows 10/11 PCs and physical multi-display/DPI/hotplug combinations.
 - Expand full-duration A/V sync and codec/image compatibility testing.
