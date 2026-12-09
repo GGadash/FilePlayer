@@ -10,4 +10,4 @@ Final archive checks passed: ZIP integrity, SHA-256 sidecar, ten unchanged curre
 
 
 ## Screenshot refresh RC 0.14.0-rc.2
-Only the screenshot, captions, release documentation and version metadata changed from rc.1. Core tests are rerun; package checks verify the current screenshot and samples. The rc.1 portable asset was refreshed with the same screenshot, so its checksum changed; historical source tags are unchanged.
+Only the screenshot, captions, release documentation and version metadata changed from rc.1. Core tests are rerun; package checks verify the current screenshot and samples. RC1 is retained locally only; its GitHub release and tag have been withdrawn. RC2 is the current public candidate.

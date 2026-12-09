@@ -1,10 +1,10 @@
 # FilePlayer 0.14.0-rc.2
 
-Screenshot refresh RC. The new FilePlayer screenshot is included in the app information, documentation and portable package. No playback behavior changes since rc.1.
+Screenshot refresh RC. The new FilePlayer screenshot is included in the app information, documentation and portable package. Playback behavior is unchanged from the previous candidate.
 
-The rc.1 portable asset was also refreshed at the user's request to replace its screenshot; its SHA-256 checksum changed. Earlier source commits/tags retain their historical contents. Prefer rc.2 for a matching current source tag and package.
+RC2 is the current downloadable release candidate. RC1 has been withdrawn from GitHub and is retained locally only. Use the [RC2 release](https://github.com/GGadash/FilePlayer/releases/tag/v0.14.0-rc.2).
 
-## Changes inherited from 0.14.0-rc.1
+## Included features
 
 First FilePlayer-branded release candidate following MFSP 0.12.0.
 
